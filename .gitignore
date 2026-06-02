@@ -1,0 +1,25 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+ENV/
+
+# Кэш
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# переменные
+.env
+
+# Базы данных и Docker-контейнеры
+postgres_data/
+redis_data/
+*.db
+*.sqlite3
+
+# Логи и операционная система
+*.log
+.DS_Store
+Thumbs.db
